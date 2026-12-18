@@ -1,0 +1,17 @@
+{
+  "name": "web-nextjs-app-router-patterns",
+  "displayName": "Next.js App Router, Server Components, and Server Actions (Kiến trúc Next.js App Router, Server Components và Server Actions)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/web-nextjs-app-router-patterns",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Next.js App Router, Server Components, and Server Actions | Kiến trúc Next.js App Router, Server Components và Server Actions - Xây dựng ứng dụng Next.js App Router với React Server",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply web-nextjs-app-router-patterns (Kiến trúc Next.js App Router, Server Components và Server Actions) to my current task",
+    "Validate inputs and checklist for web-nextjs-app-router-patterns"
+  ]
+}
